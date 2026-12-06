@@ -1,16 +1,16 @@
-## Hi there 👋
+Robert Kyalo | Python Developer | Automation and AI tools
 
-<!--
-**Kyalorobert/Kyalorobert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building practical tools that solve actual problems. Based in Nairobi, Kenya.
 
-Here are some ideas to get you started:
+What I build:
+- Data pipelines and automation scripts in Python
+- Rest APIs with FastAPI and flask
+- Machine Learning tools for fitness and performance tracking
+- Browser- based tool with JavaScript and the fetch API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current Projects:
+- API-dashboards: Multi endpoint data dashboard with pandas report
+- Browser-coach: Client side AI coaching tools in JavaScript
+
+#Stack
+Python.FastAPI.Pandas.Scikit-learn.JavaScript.Git.Supabase
